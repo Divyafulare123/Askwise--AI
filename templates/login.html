@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Askwise - Login</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: #080d1b;
+    color: white;
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 32px;
+    background: #111a30;
+    border: 1px solid #303b5b;
+    border-radius: 22px;
+    box-shadow: 0 20px 60px #0008;
+}
+
+.logo {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 800;
+    color: #a78bfa;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #9ba8c5;
+    margin-bottom: 35px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+label {
+    display: block;
+    margin: 17px 0 8px;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #344467;
+    background: #0b1326;
+    color: white;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #a78bfa;
+}
+
+button {
+    width: 100%;
+    margin-top: 27px;
+    padding: 15px;
+    border: none;
+    border-radius: 11px;
+    background: linear-gradient(100deg, #7c3aed, #2563eb);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.signup {
+    text-align: center;
+    margin-top: 25px;
+    color: #9ba8c5;
+    font-size: 14px;
+}
+
+.signup a {
+    color: #a78bfa;
+    text-decoration: none;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <div class="logo">✦ Askwise AI</div>
+
+    <p class="subtitle">Your intelligent knowledge assistant</p>
+
+    <h2>Welcome Back</h2>
+
+    <form method="POST" action="/login">
+        <label>Email Address</label>
+        <input type="email" name="email"
+         placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" name="password"
+         placeholder="Enter your password" required>
+
+        <button type="submit">Login →</button>
+    </form>
+
+    <div class="signup">
+        Don't have an account?
+        <a href="/signup">Sign Up</a>
+    </div>
+
+</div>
+
+</body>
+</html>
